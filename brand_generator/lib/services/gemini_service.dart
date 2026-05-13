@@ -3,7 +3,7 @@ import 'package:google_generative_ai/google_generative_ai.dart';
 import '../models/brand_identity.dart';
 
 class GeminiService {
-  static const String _apiKey = 'AIzaSyAl5sousYDDVeZic-MBCD8x31UvlqICSwY';
+  static const String _apiKey = 'YOUR_API_KEY_HERE';
 
   Future<BrandIdentity> generateBrandIdentity(String name, String industry, String keywords) async {
     final model = GenerativeModel(
